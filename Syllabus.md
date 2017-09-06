@@ -102,7 +102,7 @@ This schedule is subject to change depending on the interests and pace of the cl
 
 **Week 14 (12/4, 12/6):** Network communication.  Collaborative systems.
 
-**Week 15 (TUESDAY -- 12/12, 12/13):** Final Project Meetings, general debugging, a guest speaker.
+**Week 15 (12/12, TUESDAY - 12/13):** Final Project Meetings, general debugging, a guest speaker.
 
 **Final (12/19):** Final Project Presentations.
 
