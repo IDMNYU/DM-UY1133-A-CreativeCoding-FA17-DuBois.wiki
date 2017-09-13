@@ -2,6 +2,8 @@ Welcome to the wiki for Creative Coding!
 
 Take a look at the [[Syllabus]].
 
+Assignment 1: [[Drawing Machine]].
+
 **Human resources**:
 
 Creative Coding GA: 
