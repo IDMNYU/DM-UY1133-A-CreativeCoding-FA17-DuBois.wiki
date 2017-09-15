@@ -1,4 +1,5 @@
 Assignment 1: Drawing Machine
+
 Due Wednesday, 9/20, in class
 
 The mission:
