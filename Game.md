@@ -32,25 +32,4 @@ The In-House MAGNET Game Faculty (Tisch Game Center and Tandon IDM) have some am
 
 [Mohini Dutta](http://mohinidutta.com)
 
-
-[Allison Parrish](http://www.decontextualize.com)
-
-The [Rita.js](https://rednoise.org/rita/) library.
-
-[Katie Rose Pipkin](http://katierosepipkin.com)
-
-[Nick Montfort](http://nickm.com)
-
-Some artists who do amazing things with words and text:
-
-[Glenn Ligon](https://en.wikipedia.org/wiki/Glenn_Ligon)
-
-[Barbara Kruger](https://en.wikipedia.org/wiki/Barbara_Kruger)
-
-[Jenny Holzer](https://en.wikipedia.org/wiki/Jenny_Holzer)
-
-[Ed Ruscha](https://en.wikipedia.org/wiki/Edward_Ruscha)
-
-[Christopher Wool](https://en.wikipedia.org/wiki/Christopher_Wool)
-
-[Fiona Banner](https://en.wikipedia.org/wiki/Fiona_Banner)
+[Greg Trefry](http://www.giganticmechanic.com)
