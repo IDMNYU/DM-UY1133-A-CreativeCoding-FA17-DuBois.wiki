@@ -6,6 +6,8 @@ Assignment 1: [[Drawing Machine]].
 
 Assignment 2: [[Automatic Words]].
 
+Assignment 3: [[Game]].
+
 **Human resources**:
 
 Creative Coding GA: 
