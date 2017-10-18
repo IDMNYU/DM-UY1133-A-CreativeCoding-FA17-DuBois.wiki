@@ -1,6 +1,6 @@
 Assignment 3: Game
 
-Due Wednesday, 10/23, in class
+Due Wednesday, 10/25, in class
 
 The mission:
 
