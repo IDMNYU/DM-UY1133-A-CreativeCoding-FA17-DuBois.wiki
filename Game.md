@@ -25,7 +25,7 @@ The In-House MAGNET Game Faculty (Tisch Game Center and Tandon IDM) have some am
 
 [Phoenix Perry](http://phoenixperry.com)
 
-[Ramsey Masser](http://nas.sr)
+[Ramsey Nasser](http://nas.sr)
 
 [Geoff Suthers](http://www.geoffreysuthers.com)
 
