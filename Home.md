@@ -8,6 +8,8 @@ Assignment 2: [[Automatic Words]].
 
 Assignment 3: [[Game]].
 
+MIDTERM: [[Midterm]].
+
 **Human resources**:
 
 Creative Coding GA: 
