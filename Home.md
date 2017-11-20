@@ -10,6 +10,8 @@ Assignment 3: [[Game]].
 
 MIDTERM: [[Midterm]].
 
+Assignment 4: [[LASER]].
+
 **Human resources**:
 
 Creative Coding GA: 
