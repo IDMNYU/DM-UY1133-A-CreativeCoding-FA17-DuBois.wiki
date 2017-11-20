@@ -4,7 +4,7 @@ Due Wednesday, 12/4, in class
 
 The mission:
 
-**### LASER CUT SOMETHING.**
+### **LASER CUT SOMETHING.**
 
 In the MakerSpace.
 
