@@ -1,6 +1,6 @@
 Assignment 4: LASER
 
-Due Wednesday, 12/4, in class
+Due Monday, 12/4, in class
 
 The mission:
 
