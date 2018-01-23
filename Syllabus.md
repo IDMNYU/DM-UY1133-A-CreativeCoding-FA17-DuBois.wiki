@@ -36,7 +36,7 @@ This class assumes some knowledge of Max.  We’ll be doing most of the work in 
 
 **Assessment__________________________________________**
 
-Students are expected to be present, participate, and develop a project that meets regular production milestones.  There will be a final presentation of work at the end of the term, possibly in an off-site (non-NYU) venue. The grading breakdown is as follows:
+Students are expected to be present, participate, and develop a project that meets regular production milestones.  There will be a final presentation of work at the end of the term. The grading breakdown is as follows:
 
 * Participation: 25% (More than three unexcused absences will lose you a letter grade)
 * Blog: 25%
