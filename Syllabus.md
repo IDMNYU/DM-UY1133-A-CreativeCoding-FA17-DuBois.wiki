@@ -19,7 +19,7 @@ _Office Hours_: Tuesdays, 11AM-1PM
 
 **Catalog Description____________________________________________**
 
-Multichannel Media Installation and Performance is a course designed for composers and artists who want to work in a performance or installation context with immersive sound and image technology.  The course focuses on software and hardware workflows for the creative applications of multi-channel sound and immersive video for the creation of fixed, generative, reactive, performance-based, and interactive systems that can be experienced in a gallery context and in live and ensemble performance contexts.  Students will develop a semester-length project to use scale and immersion to creative effect, and will work on designing systems and pieces that encourage interactivity and group collaboration in performance.  The course will feature regular creative critique as well as an overview of relevant interaction design strategies for creating interactive spaces using sensors and cameras
+**Multichannel Media Installation and Performance** is a course designed for composers and artists who want to work in a performance or installation context with immersive sound and image technology.  The course focuses on software and hardware workflows for the creative applications of multi-channel sound and immersive video for the creation of fixed, generative, reactive, performance-based, and interactive systems that can be experienced in a gallery context and in live and ensemble performance contexts.  Students will develop a semester-length project to use scale and immersion to creative effect, and will work on designing systems and pieces that encourage interactivity and group collaboration in performance.  The course will feature regular creative critique as well as an overview of relevant interaction design strategies for creating interactive spaces using sensors and cameras
 
 **Learning Objectives____________________________________________**
 
@@ -55,7 +55,7 @@ Students will be expected to participate in class discussions, which are crucial
 
 While there is no fixed text for the class, readings will be assigned and students will be expected to research and present projects they find to be of interest.  Code that we create in class (as well as this syllabus) will be published on the class website:
 
-http://sites.bxmc.poly.edu/~lukedubois/teaching/mmip/
+[https://github.com/IDMNYU/MPATE-GE-2633-SP18-DuBois](https://github.com/IDMNYU/MPATE-GE-2633-SP18-DuBois)
 
 **Course Format_______________________________________________**
 
@@ -121,6 +121,7 @@ Other forms of academic fraud include:
 * "collaborating" between two or more students who then submit the same paper under their individual names.
 * submitting the same paper for two or more courses without the knowledge and the expressed permission of all teachers involved.
 * giving permission to another student to use your work for a class.
+
 Term paper mills (web sites and businesses set up to sell papers to students) often claim they are merely offering "information" or "research" to students and that this service is acceptable and allowed throughout the university. THIS IS ABSOLUTELY UNTRUE. If you buy and submit "research," drafts, summaries, abstracts, or final versions of a paper, you are committing plagiarism and are subject to stringent disciplinary action. Since plagiarism is a matter of fact and not intention, it is crucial that you acknowledge every source accurately and completely. If you quote anything from a source, use quotation marks and take down the page number of the quotation to use in your footnote.
 Consult The Modern Language Association (MLA) Style Guide for accepted forms of documentation, and the course handbook for information on using electronic sources. When in doubt about whether your acknowledgment is proper and adequate, consult your teacher. Show the teacher your sources and a draft of the paper in which you are using them. The obligation to demonstrate that work is your own rests with you, the student. You are responsible for providing sources, copies of your work, or verification of the date work was completed.
 Students are responsible for understanding the concept of plagiarism, and knowing and understanding the contents of the University “Statement of Academic Integrity” http://steinhardt.nyu.edu/policies/academic_integrity
@@ -130,4 +131,3 @@ Plagiarism will immediately result in a failing grade in the course and the stud
 **Students with Disabilities**
                                                                       _
 Academic accommodations are available for students with documented disabilities. Please contact the Moses Center for Students with Disabilities at 212-998-4980 for further information.  
-
