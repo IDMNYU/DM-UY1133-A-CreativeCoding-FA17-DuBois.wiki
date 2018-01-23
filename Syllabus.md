@@ -3,12 +3,19 @@
 **MPATE-GE 2633**
 
 _Professor_: R. Luke DuBois
+
 _Course Meeting Time_: Tuesdays 1-2:40PM
+
 _Classroom_: 35 w.4th Street, Room 610
+
 _Office_: MAGNET, 2 MetroTech Center, Room 884
+
 _Phone_: 646-997-0719
+
 _Email_: dubois@nyu.edu
+
 _Office Hours_: Tuesdays, 11AM-1PM
+
 
 **Catalog Description____________________________________________**
 Multichannel Media Installation and Performance is a course designed for composers and artists who want to work in a performance or installation context with immersive sound and image technology.  The course focuses on software and hardware workflows for the creative applications of multi-channel sound and immersive video for the creation of fixed, generative, reactive, performance-based, and interactive systems that can be experienced in a gallery context and in live and ensemble performance contexts.  Students will develop a semester-length project to use scale and immersion to creative effect, and will work on designing systems and pieces that encourage interactivity and group collaboration in performance.  The course will feature regular creative critique as well as an overview of relevant interaction design strategies for creating interactive spaces using sensors and cameras
