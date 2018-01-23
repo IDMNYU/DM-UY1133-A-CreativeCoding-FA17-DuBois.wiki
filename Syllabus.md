@@ -131,5 +131,5 @@ Students are responsible for understanding the concept of plagiarism, and knowin
 Plagiarism will immediately result in a failing grade in the course and the student will be reported to their school’s academic Dean.
 
 **Students with Disabilities**
-                                                                      _
+
 Academic accommodations are available for students with documented disabilities. Please contact the Moses Center for Students with Disabilities at 212-998-4980 for further information.  
