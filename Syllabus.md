@@ -123,7 +123,9 @@ Other forms of academic fraud include:
 * giving permission to another student to use your work for a class.
 
 Term paper mills (web sites and businesses set up to sell papers to students) often claim they are merely offering "information" or "research" to students and that this service is acceptable and allowed throughout the university. THIS IS ABSOLUTELY UNTRUE. If you buy and submit "research," drafts, summaries, abstracts, or final versions of a paper, you are committing plagiarism and are subject to stringent disciplinary action. Since plagiarism is a matter of fact and not intention, it is crucial that you acknowledge every source accurately and completely. If you quote anything from a source, use quotation marks and take down the page number of the quotation to use in your footnote.
+
 Consult The Modern Language Association (MLA) Style Guide for accepted forms of documentation, and the course handbook for information on using electronic sources. When in doubt about whether your acknowledgment is proper and adequate, consult your teacher. Show the teacher your sources and a draft of the paper in which you are using them. The obligation to demonstrate that work is your own rests with you, the student. You are responsible for providing sources, copies of your work, or verification of the date work was completed.
+
 Students are responsible for understanding the concept of plagiarism, and knowing and understanding the contents of the University “Statement of Academic Integrity” http://steinhardt.nyu.edu/policies/academic_integrity
 
 Plagiarism will immediately result in a failing grade in the course and the student will be reported to their school’s academic Dean.
