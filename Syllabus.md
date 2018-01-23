@@ -1,111 +1,112 @@
-![NYU SoE Logo](http://engineering.nyu.edu/files/tandon_long_black.png)
+**Special Topics in Audio Engineering: Multichannel Media Installation and Performance**
 
-**Creative Coding**
+**MPATE-GE 2633**
 
-**NYU Tandon School of Engineering: Integrated Digital Media**
+_Professor_: R. Luke DuBois
+_Course Meeting Time_: Tuesdays 1-2:40PM
+_Classroom_: 35 w.4th Street, Room 610
+_Office_: MAGNET, 2 MetroTech Center, Room 884
+_Phone_: 646-997-0719
+_Email_: dubois@nyu.edu
+_Office Hours_: Tuesdays, 11AM-1PM
 
-**Fall, 2016 – DM-UY 1133, Section A**
+**Catalog Description____________________________________________**
+Multichannel Media Installation and Performance is a course designed for composers and artists who want to work in a performance or installation context with immersive sound and image technology.  The course focuses on software and hardware workflows for the creative applications of multi-channel sound and immersive video for the creation of fixed, generative, reactive, performance-based, and interactive systems that can be experienced in a gallery context and in live and ensemble performance contexts.  Students will develop a semester-length project to use scale and immersion to creative effect, and will work on designing systems and pieces that encourage interactivity and group collaboration in performance.  The course will feature regular creative critique as well as an overview of relevant interaction design strategies for creating interactive spaces using sensors and cameras
 
-Your class meets on:
+**Learning Objectives____________________________________________**
+By the end of the course students will be able to: 
+•	Develop a vocabulary for discussing audio and video installation in a gallery context and onstage.
+•	Understand the technology behind multichannel audiovisual deployment from a computer.
+•	Acquire knowledge of the engineering behind multi-channel sound and video.
+•	Deploy their creative ideas as software.
+•	Propose and develop a complete experience as a final project.
 
-_Mondays and Wednesdays, 4:30PM-6:20PM_
+**Prerequisites/software_________________________________**
+This class assumes some knowledge of Max.  We’ll be doing most of the work in this class in Max, with some additional software tools added as necessary.  Max is available at a student discount through Cycling’74 (http://cycling74.com).
 
-In
+**Assessment__________________________________________**
+Students are expected to be present, participate, and develop a project that meets regular production milestones.  There will be a final presentation of work at the end of the term, possibly in an off-site (non-NYU) venue. The grading breakdown is as follows:
 
-_MAGNET 817_
+• Participation: 25% (More than three unexcused absences will lose you a letter grade)
+• Blog: 25%
+• Project production milestones (pre-production, two mockups): 25% 
+• Final project: 25%
 
-And your instructor is:
+ 
+_Final Project:_
+Students will be expected to complete a final project. This project will be an installation or performance using some combination of audio and visual media within an immersive context.
 
-_R. Luke DuBois_
+_Class Participation_
+Students will be expected to participate in class discussions, which are crucial to the structure of the course. Exchanging ideas and discussing problems and issues as they come up in the student’s work is a very important part of the learning process, beneficial to the entire class and therefore to the success of the course.
 
-e-mail: dubois@nyu.edu
+**Readings, Tutorials__________________________________________**
+While there is no fixed text for the class, readings will be assigned and students will be expected to research and present projects they find to be of interest.  Code that we create in class (as well as this syllabus) will be published on the class website:
+http://sites.bxmc.poly.edu/~lukedubois/teaching/mmip/
 
-phone: 646-997-0719
+**Course Format_______________________________________________**
+Classes will be conducted using direct instruction, group discussions, and small and large group activities.
 
-**Introduction**
+**Course Website______________________________________________**
+This course has a dedicated website, hosted on Github. The syllabus, details about assignments, and any other general course information will be available on the site as well. In addition, postings will be made regarding events or other items of importance regarding this course. Please also feel free to use the site to continue conversations started in class or raise new points for discussion during future class meetings.
 
-Hi there.  Creative Coding is an introductory course in software engineering for creative applications.  In this course, you will learn to program a computer through a variety of platforms, most notably P5.js, a Javascript dialect of the Processing language.  This course will introduce you to a variety of concepts in programming, and how they can be applied creatively to work in a variety of media.
+**Course Requirements__________________________________________**
+1. Class Participation
+Class participation in the form of attendance, comments, questions, and active engagement in classroom discussion is required for this course. Attendance will be taken at every class. Because we only meet once per week, missing more than one class (especially unexcused) will significantly affect your overall participation grade.
 
-**Course Objectives**
+2. Semester-long Project: Your Final Project
+In addition to class you will work in a small group over the course of the semester toward a final project that will illustrate and further the concepts discussed in class. You will present your final project to the class at the end of the semester. 
 
-Students in this course will:
-* Understand the basics of creative coding.
-* Apply their understanding of digital media to software.
-* Learn best practices for designing software within an event-driven, object-oriented, real time framework.
-* Experiment with different techniques for user input and output.
-* Propose and develop a complete software experience as a final project.
-
-**Prerequisites / Software**
-
-This class assumes you’ve taken DM-UY 1123 (Visual Foundation Studio).  We’ll be doing most of the work in this class in Javascript, using a creative coding framework called P5.js:
-
-http://p5js.org
-
-In addition, we’ll be looking at other creative coding environments, notably Arduino (http://arduino.cc) and the original Processing language (https://processing.org).  We will also be look at server-side programming in NodeJS (https://nodejs.org/en/) as a way to experiment with some things where you need a server.
-
-**Texts / Resources**
-
-There is no required textbook for this class, but two excellent ones around Creative Coding are:
-
-Getting Started with p5.js, by Lauren McCarthy, Casey Reas, and Ben Fry.  https://p5js.org/books/
-
-Processing: A Programming Handbook for Visual Designers and Artists, by Casey Reas and Ben Fry.  ISBN: 0262182629.
-
-Nature of Code, by Dan Shiffman.  ISBN: 9780985930806.  http://natureofcode.com
-
-Code that we create in class (as well as this syllabus) will be published on the class GitHub:
-
-https://github.com/IDMNYU/DM-UY1133-A-CreativeCoding-FA17-DuBois
-
-**Assignments and Grades**
-
-For this class, there will be weekly homework, a midterm programming exam, and a final project that you will present to the class.  The grading breakdown is as follows:
-
-• Everyone needs to show up and participate in class (25%).  More than three unexcused absences will lose you a letter grade.
-• Everyone needs to complete weekly homework, presented in class and published online on the day it is due (40%).
-• Everyone needs to complete a midterm take-home coding examination (10%).
-• Everyone needs to create a final project.  This project can be an interactive tool, a data visualization exercise, a performance project, or anything else I approve that shows off your creative skills within a software environment you create (25%).
-
-**Students With Disabilities**
-
-If you are student with a disability who is requesting accommodations, please contact New York University’s Moses Center for Students with Disabilities at 212-998-4980 or mosescsd@nyu.edu.  You must be registered with CSD to receive accommodations.  Information about the Moses Center can be found at www.nyu.edu/csd. The Moses Center is located at 726 Broadway on the 2nd floor.
-
-**Class Schedule**
-
+ 
+**Course Outline______________________________________________**
 This schedule is subject to change depending on the interests and pace of the class, etc.  In addition, a guest speaker or two will come in and talk about their work to the class; which specific class they appear on depends on their scheduling and availability.
 
-**Week 1 (9/6):** Introduction to the class.  Download and install the P5.js editor and Github.  Variables and simple data types.  
+_Class 1_: Introduction to the class.  Overview of hardware and software systems.  A brief survey of multichannel media art and experimental practice.
 
-**Week 2 (9/11, 9/13):** Math and stochastic behavior.  2D Graphics, Color, and Mouse interactivity.
+_Class 2_: SOUND: Using Max for multi-channel work.  Panning, virtual acoustics, and signal routing.  Thinking of space as a component in algorithmic composition.
 
-**Week 3 (9/18, 9/20):** Conditionals, loops, and algorithm design.  Keyboard interactivity.  Sprite animation and tweening.
+_Class 3_: IMAGE: OpenGL as a visual canvas; video playback and the Jitter system; synchresis and the audio-visual relationship in live video performace.
 
-**Week 4 (9/25, 9/27):** Mapping, filters, and functions.  Data Structures, Arrays, and Strings.  Working with text and fonts.
+_Class 4_: INTERACTIVITY: Basic sensor mapping and computer vision techniques; case studies on the NIME/NIVE communities and how they work with speakers and projection.
 
-**Week 5 (10/2, 10/4):** Objects and classes.  Sound and MIDI.  Using external APIs in Javascript.
+_Class 5_: Pre-production presentations.
 
-**Week 6 (10/11):** Arduinos, sensors, and HCI.  Serial communication.  Introduction to Node.
+_Class 6_: SOUND: Polyphonic resource allocation for sound synthesis and playback; electro-acoustic strategies that take advantage of multichannel playback.
 
-**Week 7 (10/16, 10/18):** Modularity and recursion.  Visualization and simulation.  Midterm assigned.
+_Class 7_: IMAGE: Visualization strategies and synaesthetic mapping; case studies: Kandinsky, Lye, Brackage, Lozano-Hemmer.  
 
-**Week 8 (10/23, 10/25):** Image processing.  Midterm due.
+_Class 8_: INTERACTIVITY: Depth-sensing cameras and kinematic tracking.  Interactive choreography and installation design.
 
-**Week 9 (10/30, 11/1):** Computer vision.
+_Class 9_: Present initial mockups of work.  Guest speaker.
 
-**Week 10 (11/6, 11/8):** Video access and non-linear narrative.  Decision trees.
+_Class 10_: SOUND: Programming time- and frequency-domain signal processing in gen~.  Strategies to simulate space and movement.
 
-**Week 11 (11/13, 11/15):** Event handling.  Physics simulations and OpenGL.
+_Class 11_: IMAGE: Developing pixel shaders; an introduction to image processing.
 
-**Week 12 (11/20):** Complex data structures.  Web calls and APIs, and full-stack development.
+_Class 12_: INTERACTIVITY: Generative strategies for visual and auditory design.  Case studies: Toni Dove, Camille Utterback, Golan Levin.
 
-**Week 13 (11/27, 11/29):** Databases.  Interactive visualization.
+_Class 13_: Present developed works-in-progress.   Putting everything together.
 
-**Week 14 (12/4, 12/6):** Network communication.  Collaborative systems.
+_Class 14_: Final Project in-class critique and troubleshooting.
 
-**Week 15 (12/12, TUESDAY - 12/13):** Final Project Meetings, general debugging, a guest speaker.
+_Final Project Presentations_: TBA.
 
-**Final (12/19):** Final Project Presentations.
+**Statement on Academic Integrity____________________________**
+Students are expected-often required-to build their work on that of other people, just as professional researchers and writers do. Giving credit to someone whose work has helped you is expected; in fact, not to give such credit is a crime. Plagiarism is the severest form of academic fraud. Plagiarism is theft. More specifically, plagiarism is presenting as your own:
+•	a phrase, sentence, or passage from another writer's work without using quotation marks;
+•	a paraphrased passage from another writer's work;
+•	facts, ideas, or written text gathered or downloaded from the Internet;
+•	another student's work with your name on it;
+•	a purchased paper or "research" from a term paper mill.
+Other forms of academic fraud include:
+•	"collaborating" between two or more students who then submit the same paper under their individual names.
+•	submitting the same paper for two or more courses without the knowledge and the expressed permission of all teachers involved.
+•	giving permission to another student to use your work for a class.
+Term paper mills (web sites and businesses set up to sell papers to students) often claim they are merely offering "information" or "research" to students and that this service is acceptable and allowed throughout the university. THIS IS ABSOLUTELY UNTRUE. If you buy and submit "research," drafts, summaries, abstracts, or final versions of a paper, you are committing plagiarism and are subject to stringent disciplinary action. Since plagiarism is a matter of fact and not intention, it is crucial that you acknowledge every source accurately and completely. If you quote anything from a source, use quotation marks and take down the page number of the quotation to use in your footnote.
+Consult The Modern Language Association (MLA) Style Guide for accepted forms of documentation, and the course handbook for information on using electronic sources. When in doubt about whether your acknowledgment is proper and adequate, consult your teacher. Show the teacher your sources and a draft of the paper in which you are using them. The obligation to demonstrate that work is your own rests with you, the student. You are responsible for providing sources, copies of your work, or verification of the date work was completed.
+Students are responsible for understanding the concept of plagiarism, and knowing and understanding the contents of the University “Statement of Academic Integrity” http://steinhardt.nyu.edu/policies/academic_integrity
 
-Enjoy the class!
+Plagiarism will immediately result in a failing grade in the course and the student will be reported to their school’s academic Dean.
 
-return [[Home]].
+**Students with Disabilities**                                                                        _
+Academic accommodations are available for students with documented disabilities. Please contact the Moses Center for Students with Disabilities at 212-998-4980 for further information.  
+
