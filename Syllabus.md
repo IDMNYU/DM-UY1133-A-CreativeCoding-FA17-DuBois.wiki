@@ -67,11 +67,11 @@ This course has a dedicated website, hosted on Github. The syllabus, details abo
 
 **Course Requirements**
 
-1 - Class Participation
+Class Participation
 
 Class participation in the form of attendance, comments, questions, and active engagement in classroom discussion is required for this course. Attendance will be taken at every class. Because we only meet once per week, missing more than one class (especially unexcused) will significantly affect your overall participation grade.
 
-2 - Semester-long Project: Your Final Project
+Semester-long Project: Your Final Project
 
 In addition to class you will work in a small group over the course of the semester toward a final project that will illustrate and further the concepts discussed in class. You will present your final project to the class at the end of the semester. 
 
