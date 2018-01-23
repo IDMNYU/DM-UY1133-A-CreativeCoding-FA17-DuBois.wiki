@@ -17,11 +17,11 @@ _Email_: dubois@nyu.edu
 _Office Hours_: Tuesdays, 11AM-1PM
 
 
-**Catalog Description____________________________________________**
+**Catalog Description**
 
 **Multichannel Media Installation and Performance** is a course designed for composers and artists who want to work in a performance or installation context with immersive sound and image technology.  The course focuses on software and hardware workflows for the creative applications of multi-channel sound and immersive video for the creation of fixed, generative, reactive, performance-based, and interactive systems that can be experienced in a gallery context and in live and ensemble performance contexts.  Students will develop a semester-length project to use scale and immersion to creative effect, and will work on designing systems and pieces that encourage interactivity and group collaboration in performance.  The course will feature regular creative critique as well as an overview of relevant interaction design strategies for creating interactive spaces using sensors and cameras
 
-**Learning Objectives____________________________________________**
+**Learning Objectives**
 
 By the end of the course students will be able to: 
 * Develop a vocabulary for discussing audio and video installation in a gallery context and onstage.
@@ -30,11 +30,11 @@ By the end of the course students will be able to:
 * Deploy their creative ideas as software.
 * Propose and develop a complete experience as a final project.
 
-**Prerequisites/software_________________________________**
+**Prerequisites/software**
 
 This class assumes some knowledge of Max.  We’ll be doing most of the work in this class in Max, with some additional software tools added as necessary.  Max is available at a student discount through Cycling’74 (http://cycling74.com).
 
-**Assessment__________________________________________**
+**Assessment**
 
 Students are expected to be present, participate, and develop a project that meets regular production milestones.  There will be a final presentation of work at the end of the term. The grading breakdown is as follows:
 
@@ -51,21 +51,21 @@ _Class Participation_
 
 Students will be expected to participate in class discussions, which are crucial to the structure of the course. Exchanging ideas and discussing problems and issues as they come up in the student’s work is a very important part of the learning process, beneficial to the entire class and therefore to the success of the course.
 
-**Readings, Tutorials__________________________________________**
+**Readings, Tutorials**
 
 While there is no fixed text for the class, readings will be assigned and students will be expected to research and present projects they find to be of interest.  Code that we create in class (as well as this syllabus) will be published on the class website:
 
 [https://github.com/IDMNYU/MPATE-GE-2633-SP18-DuBois](https://github.com/IDMNYU/MPATE-GE-2633-SP18-DuBois)
 
-**Course Format_______________________________________________**
+**Course Format**
 
 Classes will be conducted using direct instruction, group discussions, and small and large group activities.
 
-**Course Website______________________________________________**
+**Course Website**
 
 This course has a dedicated website, hosted on Github. The syllabus, details about assignments, and any other general course information will be available on the site as well. In addition, postings will be made regarding events or other items of importance regarding this course. Please also feel free to use the site to continue conversations started in class or raise new points for discussion during future class meetings.
 
-**Course Requirements__________________________________________**
+**Course Requirements**
 
 1. Class Participation
 
@@ -75,7 +75,7 @@ Class participation in the form of attendance, comments, questions, and active e
 
 In addition to class you will work in a small group over the course of the semester toward a final project that will illustrate and further the concepts discussed in class. You will present your final project to the class at the end of the semester. 
 
-**Course Outline______________________________________________**
+**Course Outline**
 
 This schedule is subject to change depending on the interests and pace of the class, etc.  In addition, a guest speaker or two will come in and talk about their work to the class; which specific class they appear on depends on their scheduling and availability.
 
@@ -109,7 +109,7 @@ _Class 14_: Final Project in-class critique and troubleshooting.
 
 _Final Project Presentations_: TBA.
 
-**Statement on Academic Integrity____________________________**
+**Statement on Academic Integrity**
 
 Students are expected-often required-to build their work on that of other people, just as professional researchers and writers do. Giving credit to someone whose work has helped you is expected; in fact, not to give such credit is a crime. Plagiarism is the severest form of academic fraud. Plagiarism is theft. More specifically, plagiarism is presenting as your own:
 * a phrase, sentence, or passage from another writer's work without using quotation marks;
