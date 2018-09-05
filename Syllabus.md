@@ -4,7 +4,7 @@
 
 **NYU Tandon School of Engineering: Integrated Digital Media**
 
-**Fall, 2018 – DM-UY 1133, Section A**
+**Fall, 2017 – DM-UY 1133, Section A**
 
 Your class meets on:
 
